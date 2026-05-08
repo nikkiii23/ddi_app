@@ -1,0 +1,93 @@
+drug_name,disease_group,brand_names
+Metformin,Diabetes,Glycomet|Glucophage|Fortamet
+Gliclazide,Diabetes,Diamicron|Glizid
+Repaglinide,Diabetes,Prandin|NovoNorm
+Pioglitazone,Diabetes,Actos
+Rosiglitazone,Diabetes,Avandia
+Sitagliptin,Diabetes,Januvia
+Saxagliptin,Diabetes,Onglyza
+Acarbose,Diabetes,Glucobay|Precose
+Alogliptin,Diabetes,Nesina|Vipidia
+Linagliptin,Diabetes,Tradjenta
+Glipizide,Diabetes,Glucotrol|Minidiab
+Tolbutamide,Diabetes,Orinase
+Tolazamide,Diabetes,Tolinase
+Bromocriptine,Diabetes,Cycloset|Parlodel
+Glimepiride,Diabetes,Amaryl
+Chlorpropamide,Diabetes,Diabinese
+Colesevelam,Diabetes,Welchol
+Glyburide,Diabetes,DiaBeta|Micronase|Glynase
+Miglitol,Diabetes,Glyset
+Nateglinide,Diabetes,Starlix
+Dapagliflozin,Diabetes,Farxiga|Forxiga
+Canagliflozin,Diabetes,Invokana
+Empagliflozin,Diabetes,Jardiance
+Ertugliflozin,Diabetes,Steglatro
+Lixisenatide,Diabetes,Lyxumia|Adlyxin
+Exenatide,Diabetes,Byetta|Bydureon
+Semaglutide,Diabetes,Ozempic|Wegovy|Rybelsus
+Albiglutide,Diabetes,Tanzeum
+Dulaglutide,Diabetes,Trulicity
+Liraglutide,Diabetes,Victoza|Saxenda
+Atorvastatin,Cholesterol,Lipitor|Torvast
+Rosuvastatin,Cholesterol,Crestor
+Simvastatin,Cholesterol,Zocor
+Fluvastatin,Cholesterol,Lescol
+Pravastatin,Cholesterol,Pravachol
+Lovastatin,Cholesterol,Mevacor|Altoprev
+Pitavastatin,Cholesterol,Livalo|Zypitamag
+Ezetimibe,Cholesterol,Zetia|Ezetrol
+Evolocumab,Cholesterol,Repatha
+Alirocumab,Cholesterol,Praluent
+Dalcetrapib,Cholesterol,
+Fenofibrate,Cholesterol,Tricor|Fenoglide
+Gemfibrozil,Cholesterol,Lopid
+Niacin,Cholesterol,Niaspan
+Colestipol,Cholesterol,Colestid
+Lisinopril,Hypertension,Prinivil|Zestril
+Enalapril,Hypertension,Vasotec|Renitec
+Ramipril,Hypertension,Altace|Tritace
+Perindopril,Hypertension,Aceon|Coversyl
+Fosinopril,Hypertension,Monopril
+Quinapril,Hypertension,Accupril
+Amlodipine,Hypertension,Norvasc
+Nifedipine,Hypertension,Procardia|Adalat
+Losartan,Hypertension,Cozaar
+Valsartan,Hypertension,Diovan
+Irbesartan,Hypertension,Avapro
+Azilsartan medoxomil,Hypertension,Edarbi
+Prazosin,Hypertension,Minipress
+Doxazosin,Hypertension,Cardura
+Hydrochlorothiazide,Hypertension,Microzide|Esidrix
+Chlorthalidone,Hypertension,Thalitone|Hygroton
+Nitroglycerin,Heart Ailment,Nitrostat|Nitro-Bid|Minitran
+Isosorbide mononitrate,Heart Ailment,Imdur|Ismo
+Isosorbide dinitrate,Heart Ailment,Isordil|Dilatrate
+Carvedilol,Heart Ailment,Coreg
+Metoprolol,Heart Ailment,Lopressor|Toprol-XL
+Bisoprolol,Heart Ailment,Zebeta|Concor
+Digoxin,Heart Ailment,Lanoxin
+Amiodarone,Heart Ailment,Cordarone|Pacerone
+Ivabradine,Heart Ailment,Corlanor|Procoralan
+Spironolactone,Heart Ailment,Aldactone
+Sacubitril,Heart Ailment,Entresto
+Warfarin,Anti-coagulants,Coumadin|Jantoven
+Dabigatran,Anti-coagulants,Pradaxa
+Rivaroxaban,Anti-coagulants,Xarelto
+Apixaban,Anti-coagulants,Eliquis
+Edoxaban,Anti-coagulants,Savaysa|Lixiana
+Heparin,Anti-coagulants,
+Enoxaparin,Anti-coagulants,Lovenox|Clexane
+Acenocoumarol,Anti-coagulants,Sintrom
+Phenprocoumon,Anti-coagulants,Marcumar
+Fondaparinux,Anti-coagulants,Arixtra
+Aspirin,Anti-platelets,Bayer Aspirin|Ecotrin|Disprin
+Clopidogrel,Anti-platelets,Plavix
+Ticagrelor,Anti-platelets,Brilinta|Brilique
+Prasugrel,Anti-platelets,Effient|Efient
+Ticlopidine,Anti-platelets,Ticlid
+Dipyridamole,Anti-platelets,Persantine|Aggrenox
+Cilostazol,Anti-platelets,Pletal
+Vorapaxar,Anti-platelets,Zontivity
+Tirofiban,Anti-platelets,Aggrastat
+Cangrelor,Anti-platelets,Kengreal
